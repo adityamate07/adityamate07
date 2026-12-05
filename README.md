@@ -14,8 +14,6 @@ Welcome to my GitHub profile! I'm passionate about transforming raw data into me
 - 🌱 Continuously learning new technologies and analytical techniques.
 - 🎯 Looking for opportunities to grow as a Data Analyst.
 
-## 🛠️ Technical Skills
-
 ## 🛠️ Tech Stack & Skills
 
 <p align="left">
