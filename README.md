@@ -31,21 +31,21 @@ Analyzed crowdfunding data to identify project trends, funding patterns and camp
 
 **Tools:** Excel, SQL, Power BI, Tableau
 
-[https://github.com/YOUR-USERNAME/Kickstarter-Crowdfunding-Analysis](https://github.com/adityamate07/Kickstarter-Crowdfunding-Analysis/edit/main/README.md)
+[View Project](https://github.com/adityamate07/Kickstarter-Crowdfunding-Analysis)
 
 ### 2. Manufacturing Analysis
 Analyzed manufacturing data to understand production performance, operational efficiency and business trends.
 
 **Tools:** Excel, SQL, Power BI, Tableau
 
-[View Project](https://github.com/YOUR-USERNAME/Manufacturing-Analysis)
+[View Project](https://github.com/adityamate07/Manufacturing-Analysis)
 
 ### 3. Olist E-Commerce Analysis
 Analyzed Brazilian e-commerce data to explore sales performance, customer behavior, product trends and delivery patterns.
 
 **Tools:** Excel, SQL, Power BI, Tableau
 
-[View Project](https://github.com/YOUR-USERNAME/Olist-E-Commerce-Analysis)
+[View Project](https://github.com/adityamate07/Olist-E-Commerce-Analysis)
 
 ## 💻 Tools & Technologies
 
