@@ -6,10 +6,6 @@
 
 
 
-
-
-I am passionate about transforming raw data into meaningful insights, building interactive dashboards, and supporting data-driven business decisions through analytics.
-
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau
 
 Welcome to my GitHub profile! I'm passionate about transforming raw data into meaningful insights and creating interactive dashboards that support data-driven decision-making.
