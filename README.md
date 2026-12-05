@@ -16,13 +16,22 @@ Welcome to my GitHub profile! I'm passionate about transforming raw data into me
 
 ## 🛠️ Technical Skills
 
-| Category | Tools |
-|---|---|
-| Data Analysis | Microsoft Excel |
-| Database | SQL |
-| Visualization | Power BI, Tableau |
-| Data Preparation | Excel, Power Query |
-| Reporting | Interactive Dashboards |
+## 🛠️ Tech Stack & Skills
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+</p>
+
+**Core Skills**
+- Data Cleaning & Transformation
+- Exploratory Data Analysis
+- SQL Queries & Data Management
+- Dashboard Development
+- Data Visualization & Reporting
+- Business Insights
 
 ## 📂 Featured Projects
 
