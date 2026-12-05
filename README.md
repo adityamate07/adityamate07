@@ -1,6 +1,21 @@
 <p align="center">
   <img src="aditya-github-banner.png" width="100%" alt="Aditya - Aspiring Data Analyst"/>
 </p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # Hi, I'm Aditya! 👋
 
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau
