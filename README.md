@@ -8,8 +8,7 @@
 
 
 
-
-## Welcome to My Data Analytics Portfolio 📊
+I am passionate about transforming raw data into meaningful insights, building interactive dashboards, and supporting data-driven business decisions through analytics.
 
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau
 
