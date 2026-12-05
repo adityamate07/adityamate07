@@ -31,7 +31,7 @@ Analyzed crowdfunding data to identify project trends, funding patterns and camp
 
 **Tools:** Excel, SQL, Power BI, Tableau
 
-[View Project](https://github.com/YOUR-USERNAME/Kickstarter-Crowdfunding-Analysis)
+[View Project]([https://github.com/YOUR-USERNAME/Kickstarter-Crowdfunding-Analysis](https://github.com/adityamate07/Kickstarter-Crowdfunding-Analysis/edit/main/README.md))
 
 ### 2. Manufacturing Analysis
 Analyzed manufacturing data to understand production performance, operational efficiency and business trends.
