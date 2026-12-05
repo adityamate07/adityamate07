@@ -63,8 +63,19 @@ Excel • SQL • Power BI • Tableau
 - LinkedIn: [www.linkedin.com/in/aditya-mate-6568b5271]
 - Email: [adityamate986@gmail.com]
 
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adityamate07&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityamate07&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityamate07&theme=tokyonight&hide_border=true" />
+</p>
+
 ---
 
-⭐ Thank you for visiting my GitHub profile!
+⭐ Thanks for visiting my profile!
 
-*Turning Data into Insights.*
+*Let's turn data into insights!*
