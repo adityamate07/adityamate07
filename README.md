@@ -9,14 +9,7 @@
 
 
 
-
-
-
-
-
-
-
-# Hi, I'm Aditya! 👋
+## Welcome to My Data Analytics Portfolio 📊
 
 ### Aspiring Data Analyst | Excel | SQL | Power BI | Tableau
 
